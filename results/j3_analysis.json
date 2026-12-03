@@ -1,0 +1,107 @@
+{
+  "n_crops": 60,
+  "n_trips": 3000,
+  "tests": [
+    {
+      "test": "F1",
+      "comparison": "CTX/fused/every1 - CTX/mixed/every1 (pts)",
+      "n": 60,
+      "median_diff": -6.342357453562772,
+      "ci95": [
+        -7.604159341331479,
+        -5.093054376304394
+      ],
+      "frac_negative": 1.0,
+      "p": 1.6295557943119345e-11,
+      "p_holm": 6.518223177247738e-11
+    },
+    {
+      "test": "F2",
+      "comparison": "CTX/fused/steep_only - CTX/mixed/steep_only (pts)",
+      "n": 60,
+      "median_diff": -0.6270390546229956,
+      "ci95": [
+        -1.1032825987724593,
+        -0.11587249121406407
+      ],
+      "frac_negative": 0.7166666666666667,
+      "p": 0.0008999070374378066,
+      "p_holm": 0.0017998140748756131
+    },
+    {
+      "test": "F3",
+      "comparison": "CTX/fused/steep_only - none/fused/steep_only (pts)",
+      "n": 60,
+      "median_diff": -1.0210765214547286,
+      "ci95": [
+        -2.7473269366912967,
+        -0.42589635208339705
+      ],
+      "frac_negative": 0.8166666666666667,
+      "p": 2.56185039216565e-07,
+      "p_holm": 7.685551176496951e-07
+    },
+    {
+      "test": "F4",
+      "comparison": "Spearman(p90 slope, none - CTX), fused steep-only",
+      "n": 60,
+      "rho": 0.742539594331759,
+      "ci95": [
+        0.5771445260347131,
+        0.8483235235602344
+      ],
+      "p": 5.569239970836034e-12,
+      "p_holm": 2.784619985418017e-11
+    },
+    {
+      "test": "F5",
+      "comparison": "CTX/fused/every1 - CTX/fused/steep_only (pts)",
+      "n": 60,
+      "median_diff": 0.476895179647483,
+      "ci95": [
+        -0.23396635282784614,
+        1.0267960763577486
+      ],
+      "frac_negative": 0.4166666666666667,
+      "p": 0.1803065558312411,
+      "p_holm": 0.1803065558312411
+    },
+    {
+      "test": "F6",
+      "comparison": "Page trend E8<E20<E40<E100<none, fused steep-only",
+      "n": 60,
+      "L": 3137.0,
+      "medians_pct": [
+        1.5786984152106374,
+        2.6950645370340256,
+        3.016768411157821,
+        3.935514309185771,
+        5.48866301342038
+      ],
+      "p": 7.934749784822498e-30,
+      "p_holm": 4.7608498708934986e-29
+    }
+  ],
+  "prep_status": {
+    "excluded_pairs_2": {
+      "benign": 0,
+      "moderate": 0,
+      "rugged": 1
+    },
+    "no_full_ctx": {
+      "benign": 17,
+      "moderate": 18,
+      "rugged": 9
+    },
+    "ok": {
+      "benign": 20,
+      "moderate": 20,
+      "rugged": 20
+    },
+    "rejected_registration": {
+      "benign": 17,
+      "moderate": 5,
+      "rugged": 0
+    }
+  }
+}

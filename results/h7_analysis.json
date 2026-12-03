@@ -1,0 +1,42 @@
+{
+  "n_crops": 60,
+  "n_trips": 7200,
+  "tests": [
+    {
+      "test": "H7a",
+      "comparison": "no prior, every step: thrash fused - mixed",
+      "n": 60,
+      "mean_diff": -0.09000000000000001,
+      "mean_fused": 0.05333333333333334,
+      "mean_mixed": 0.14333333333333337,
+      "p": 0.0016974979738239098,
+      "p_holm": 0.0016974979738239098
+    },
+    {
+      "test": "H7b",
+      "comparison": "E40, every step: extra energy fused - mixed (pts)",
+      "n": 60,
+      "median_diff": -2.6972050086970567,
+      "ci95": [
+        -3.63932979624523,
+        -2.087930121909484
+      ],
+      "frac_fused_better": 0.9833333333333333,
+      "p": 1.7141493981716166e-11,
+      "p_holm": 5.1424481945148495e-11
+    },
+    {
+      "test": "H7c",
+      "comparison": "E40, fused: extra energy every step - steep-only (pts)",
+      "n": 60,
+      "median_diff": -1.1371992451872304,
+      "ci95": [
+        -1.9554551043137733,
+        -0.6749540947016254
+      ],
+      "frac_every_step_better": 0.9166666666666666,
+      "p": 5.062251686302202e-09,
+      "p_holm": 1.0124503372604404e-08
+    }
+  ]
+}
