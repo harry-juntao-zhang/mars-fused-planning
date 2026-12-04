@@ -59,3 +59,13 @@ HiRISE DTMs: NASA PDS / University of Arizona. CTX DTMs: USGS Astrogeology
 Code: MIT (see `LICENSE`). Results and protocol: CC BY 4.0.
 Parts of the code were written with the help of an AI assistant (Claude, Anthropic); see the
 paper's AI disclosure.
+
+## Files added on 2026-12-04
+
+| Path | Contents |
+|---|---|
+| `results/sens_v16_*` | Robustness checks (fusion correction length, rolling resistance), reported in Section 4.3 |
+| `results/h4_*`, `results/h5_*`, `results/j1_analysis.*`, `results/j2_analysis.*` | Earlier experiment runs and analyses referred to in the protocol |
+| `posthoc_offset_control.py`, `results/posthoc/offset_control_runs.csv` | Post-hoc mechanism check (constant offset, tilted offset, 20 m block-mean prior; not pre-registered) |
+| `paper/make_figs_v3.py` | Figures of the submitted manuscript (vector PDF and TIFF) |
+| `paper/build_refs.py` | Numbers the citations and builds the reference list |
