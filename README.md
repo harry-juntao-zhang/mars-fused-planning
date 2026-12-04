@@ -1,7 +1,7 @@
 # Consistent map fusion for energy-aware Mars rover planning
 
 Code, pre-registration protocol and per-trip results for the paper
-"[title to be added]" (J. Zhang, [year]). Data DOI: [Zenodo DOI to be added].
+"[title to be added]" (J. Zhang, [year]). Data DOI: [10.5281/zenodo.24801843](https://doi.org/10.5281/zenodo.24801843).
 
 ## What is here
 
